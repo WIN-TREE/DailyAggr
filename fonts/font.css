@@ -1,0 +1,28 @@
+@font-face {
+font-family: 'JetbrainsMono';
+src: url('./JetBrainsMonoNLNerdFontMono-Medium.ttf') format('truetype');
+font-weight: normal;
+font-style: normal;
+font-display: swap;
+}
+@font-face {
+font-family: 'Misans-m';
+src: url('./MiSans-Medium.ttf') format('truetype');
+font-weight: normal;
+font-style: normal;
+font-display: swap;
+}
+@font-face {
+font-family: 'Misans-b';
+src: url('./MiSans-Bold.ttf') format('truetype');
+font-weight: normal;
+font-style: normal;
+font-display: swap;
+}
+@font-face {
+font-family: 'segoemj';
+src: url('./seguiemj.ttf') format('truetype');
+font-weight: normal;
+font-style: normal;
+font-display: swap;
+}
